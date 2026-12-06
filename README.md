@@ -2,6 +2,20 @@
 
 An academic data analytics project developed for a Big Data Analysis elective as part of a B.Sc. in Computer Science.
 
+## Project Context
+
+This project was developed as part of my B.Sc. in Computer Science, focusing on data processing, SQL-based analysis, database integration, and interactive data visualisation.
+
+## Known Limitations & Future Improvements
+
+- Make dataset and database paths configurable.
+- Improve portability across operating systems.
+- Improve reproducibility of the complete data processing pipeline.
+- Introduce automated data validation and testing.
+
+The original source dataset is not included in this repository.
+
+
 The project explores relationships between business characteristics, customer reviews, ratings, and business closure using Python and SQL.
 
 ## Tech Stack
